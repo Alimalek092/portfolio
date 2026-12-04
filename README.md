@@ -11,7 +11,7 @@
 - **Editorial Design System**: Refined Cormorant Garamond serif paired with condensed architectural Oswald titles on translucent frosted cream glass.
 
 ## 🚀 Key Content & Sections
-- **Hero & Founder Pitch**: 16-year-old founder shipping real products while finishing Class 12 commerce.
+- **Hero & Founder Pitch**: Founder shipping real products while finishing Class 12th.
 - **Traction & Metrics**: ~20 daily vidvisual visitors, 17 verified certifications, 20–100 X views per post, 15+ books read this year.
 - **Ventures & Experience**:
   - `vidvisual` (Freemium SaaS deployed on Next.js & Vercel)
