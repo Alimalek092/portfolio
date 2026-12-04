@@ -2,7 +2,7 @@
 
 > Official personal portfolio website of **Ali Malek** — 16-year-old founder of [vidvisual.xyz](https://vidvisual.xyz), AI product builder, and full-stack developer based in Ahmedabad, Gujarat, India.
 
-![Portfolio Preview](portrait.jpg)
+![Portfolio Preview](x-profile.jpg)
 
 ## 🌸 Visual Highlights
 - **Reactive Particle Canvas**: High-performance physics simulation of wind-blown cherry blossoms and white flowers that dynamically steer, follow, and chase cursor or touch movements.
