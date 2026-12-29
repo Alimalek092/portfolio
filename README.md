@@ -1,6 +1,6 @@
 # Ali Malek • Founder & AI Product Builder Portfolio
 
-> Official personal portfolio website of **Ali Malek** — 16-year-old founder of [vidvisual.xyz](https://vidvisual.xyz), AI product builder, and full-stack developer based in Ahmedabad, Gujarat, India.
+> Official personal portfolio website of **Ali Malek** — founder of [vidvisual.xyz](https://vidvisual.xyz) & AI product builder.
 
 ![Portfolio Preview](x-profile.jpg)
 
@@ -11,16 +11,15 @@
 - **Editorial Design System**: Refined Cormorant Garamond serif paired with condensed architectural Oswald titles on translucent frosted cream glass.
 
 ## 🚀 Key Content & Sections
-- **Hero & Founder Pitch**: Founder shipping real products while finishing Class 12th.
-- **Traction & Metrics**: ~20 daily vidvisual visitors, 17 verified certifications, 20–100 X views per post, 15+ books read this year.
-- **Ventures & Experience**:
+- **Hero**: Minimal editorial intro featuring the X profile picture inside the interactive blossom portal.
+- **About**: Concise overview focused on web software and autonomous AI workflows.
+- **Selected Work**:
   - `vidvisual` (Freemium SaaS deployed on Next.js & Vercel)
-  - `AliOS` (Personal AI Operating System via Telegram, Gemini, Make.com, Google Sheets)
-  - `AI Market Digest` (Weekly Monday intelligence RSS + LLM briefing via Gmail)
-  - `Nagina Shoes & Co.` (B2B wholesale 3D footwear demo video creation)
-- **17 Verified Certifications**: Across Google Coursera, Meta, Google Cloud Simplilearn, Saylor University, HP LIFE, LinkedIn Learning, and IANT SCSE.
-- **1-Click Resume Download**: Instant download of the verified official 2-page PDF (`Ali_Malek_Resume.pdf`).
-- **Contact Command Center**: Direct email, WhatsApp, LinkedIn, X, GitHub, and YouTube links.
+  - `AliOS` (Personal AI System via Telegram, Gemini, Make.com, Google Sheets)
+  - `AI Market Digest` (Weekly intelligence RSS + LLM briefing via Gmail)
+  - `Nagina Shoes & Co.` (B2B wholesale 3D product video showcase)
+- **Core Stack & Resume**: Compact 3-column stack overview and 1-click PDF resume download (`Ali_Malek_Resume.pdf`).
+- **Contact**: Email, X, LinkedIn, and GitHub links.
 
 ## 🛠️ Tech Stack
 - **HTML5 Canvas**: Custom vector drawing and anti-gravity physics engine.

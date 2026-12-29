@@ -656,11 +656,12 @@ section {
   -webkit-backdrop-filter: blur(14px);
   border: var(--border-glass-card);
   border-radius: 28px;
-  padding: 48px;
+  padding: 44px 48px;
   box-shadow: var(--shadow-glass);
   display: grid;
-  grid-template-columns: 1.25fr 0.95fr;
-  gap: 48px;
+  grid-template-columns: 1.35fr 0.85fr;
+  align-items: center;
+  gap: 44px;
   position: relative;
   overflow: hidden;
 }
